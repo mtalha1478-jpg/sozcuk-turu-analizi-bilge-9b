@@ -30,7 +30,7 @@ Sunucu adresi ve model adı `yapay_zeka.py` başındaki `API_URL` ve `MODEL_ADI`
 
 ## Test sonuçları
 
-[UD Turkish-BOUN](https://github.com/UniversalDependencies/UD_Turkish-BOUN) test setinden (`tr_boun-ud-test.conllu`) 114 cümle (1000 kelime) ile ölçüldü. UD etiketleri bu projedeki 8 türe çevrildi; noktalama işaretleri sayılmadı, fiilimsiler ise sıfat-fiil → Sıfat, zarf-fiil → Zarf, isim-fiil → İsim olarak değerlendirildi.
+[UD Turkish-BOUN](https://github.com/UniversalDependencies/UD_Turkish-BOUN) test setinden (`tr_boun-ud-test.conllu`) 114 cümle (1000 kelime) ile ölçüldü. UD etiketleri bu projedeki 8 türe çevrildi (isim ← NOUN, PROPN; sıfat ← ADJ, DET; zamir ← PRON; zarf ← ADV; fiil ← VERB; edat ← ADP; bağlaç ← CCONJ, SCONJ; ünlem ← INTJ). Noktalama ve bu tablonun dışında kalan etiketler (sayılar, yardımcı fiiller vb.) sayılmadı.
 
 **Genel doğruluk: 790 / 1000 = %79,0**
 
