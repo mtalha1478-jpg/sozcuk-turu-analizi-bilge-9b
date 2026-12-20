@@ -53,7 +53,7 @@ Model hata yapabilir ve bir kelimeyi yanlış etiketleyebilir. Beklenmeyen bir c
 
 ## Test ortamı
 
-AMD Radeon RX 9060 XT (16 GB), LM Studio 0.4.31, Vulkan motoru, Bilge-9B-base GGUF Q8_0.
+AMD Radeon RX 9060 XT (16 GB), LM Studio 0.4.31, Vulkan motoru, Bilge-9B-base (kendi dönüştürdüğüm GGUF Q8_0 sürümü).
 
 ## Lisans ve kaynaklar
 
