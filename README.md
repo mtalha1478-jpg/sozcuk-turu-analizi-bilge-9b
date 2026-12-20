@@ -15,7 +15,7 @@ Bilge-9B-base, sohbet için değil metin tamamlamak için eğitilmiş bir temel 
 
 ## Kurulum
 
-1. **Modeli indir.** Model dosyası (yaklaşık 9,6 GB) bu depoda yok, Hugging Face'ten indir: [GGUF Q8_0 sürümü](https://huggingface.co/KULLANICI_ADI/REPO_ADI) (orijinal model: [BILGEM-AI/Bilge-9B-base](https://huggingface.co/BILGEM-AI/Bilge-9B-base)).
+1. **Modeli indir.** Model dosyası (yaklaşık 9,6 GB) bu depoda yok, Hugging Face'ten indir: [GGUF Q8_0 sürümü](https://huggingface.co/gorunmez/Talha-Bilge-9B-base-Q8_0) (orijinal model: [BILGEM-AI/Bilge-9B-base](https://huggingface.co/BILGEM-AI/Bilge-9B-base)).
 2. **LM Studio'yu kur** ([lmstudio.ai](https://lmstudio.ai)), `.gguf` dosyasını modeller klasörüne `models/yayinci/model-adi/dosya.gguf` düzeninde koy, modeli yükle ve yerel sunucuyu başlat.
 3. **Bağımlılığı kur** (Tkinter Python ile birlikte gelir):
    ```bash
