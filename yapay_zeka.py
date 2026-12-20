@@ -1,7 +1,7 @@
 import requests
 
 API_URL = "http://127.0.0.1:1234/v1/completions"
-MODEL_ADI = "bilge-9b-base"
+MODEL_ADI = "talha-bilge-9b-base-q8_0"  # LM Studio'da görünen API model kimliği
 
 FEW_SHOT_ORNEKLER = """Aşağıdaki Türkçe cümlelerdeki her kelimenin sözcük türünü (İsim, Sıfat, Zamir, Zarf, Fiil, Edat, Bağlaç, Ünlem) sırayla yaz.
 
