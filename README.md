@@ -26,11 +26,11 @@ Bilge-9B-base, sohbet için değil metin tamamlamak için eğitilmiş bir temel 
    python arayuz.py
    ```
 
-Sunucu adresi ve model adı `yapay_zeka.py` başındaki `API_URL` ve `MODEL_ADI` değişkenlerinde (varsayılan: `http://127.0.0.1:1234`, `bilge-9b-base`). LM Studio'da portun ya da model kimliğin farklıysa oradan değiştir.
+Sunucu adresi ve model adı `yapay_zeka.py` başındaki `API_URL` ve `MODEL_ADI` değişkenlerinde (varsayılan: `http://127.0.0.1:1234/v1/completions`, `talha-bilge-9b-base-q8_0`). LM Studio'da portun ya da model kimliğin farklıysa oradan değiştir.
 
 ## Test sonuçları
 
-[UD Turkish-BOUN](https://github.com/UniversalDependencies/UD_Turkish-BOUN) test setinden (`tr_boun-ud-test.conllu`) 114 cümle (1000 kelime) ile ölçüldü. UD Turkish-BOUN test setinin (`tr_boun-ud-test.conllu`) ilk cümlelerinden, 1000 kelimeye ulaşılana kadar 114 cümle kullanıldı (son cümle yarım kalmış olabilir). UD etiketleri bu projedeki 8 türe çevrildi (isim ← NOUN, PROPN; sıfat ← ADJ, DET; zamir ← PRON; zarf ← ADV; fiil ← VERB; edat ← ADP; bağlaç ← CCONJ, SCONJ; ünlem ← INTJ). Kip almamış fiillerde fiilimsi biçimine bakıldı: sıfat-fiil → Sıfat, zarf-fiil → Zarf, isim-fiil → İsim. Noktalama ve bu tablonun dışında kalan etiketler (sayılar, yardımcı fiiller vb.) doğruluğa dahil edilmedi; 1000 sayısı yalnızca değerlendirilen kelimeleri gösterir.
+[UD Turkish-BOUN](https://github.com/UniversalDependencies/UD_Turkish-BOUN) test setinin (`tr_boun-ud-test.conllu`) ilk cümlelerinden, 1000 kelimeye ulaşılana kadar 114 cümle kullanıldı (son cümle 1000. kelimede kesildi). UD etiketleri bu projedeki 8 türe çevrildi (isim ← NOUN, PROPN; sıfat ← ADJ, DET; zamir ← PRON; zarf ← ADV; fiil ← VERB; edat ← ADP; bağlaç ← CCONJ, SCONJ; ünlem ← INTJ). Kip almamış fiillerde fiilimsi biçimine bakıldı: sıfat-fiil → Sıfat, zarf-fiil → Zarf, isim-fiil → İsim. Noktalama ve bu tablonun dışında kalan etiketler (sayılar, yardımcı fiiller vb.) doğruluğa dahil edilmedi; 1000 sayısı yalnızca değerlendirilen kelimeleri gösterir.
 
 **Genel doğruluk: 790 / 1000 = %79,0**
 
