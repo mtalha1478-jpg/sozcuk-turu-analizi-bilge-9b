@@ -8,10 +8,25 @@ Türkçe cümlelerdeki her kelimenin sözcük türünü (İsim, Sıfat, Zamir, Z
 
 Bilge-9B-base, sohbet için değil metin tamamlamak için eğitilmiş bir temel modeldir. Bu yüzden modele talimat vermek yerine doğru etiketlenmiş örnek cümleler gösteriliyor (few-shot prompting). Cümledeki her kelime için model sırayla bir kez çağrılıyor ve o kelimenin türünü tamamlıyor. Her etiket bir sonraki kelimenin istemine eklendiği için model cümle boyunca aynı kalıbı sürdürüyor. Sonuçlar tür tür gruplanarak gösteriliyor.
 
+## Ekran görüntüleri
+
+<img width="509" height="349" alt="image" src="https://github.com/user-attachments/assets/69c61f73-e2d9-43e2-ab7d-9d0fe692dedf" />
+
+*Tkinter arayüzünde örnek bir cümlenin sözcük türlerine ayrılmış çıktısı.*
+
+<img width="1116" height="241" alt="image" src="https://github.com/user-attachments/assets/e03c3b31-6cd5-4c29-8c62-cad22e01f722" />
+
+*LM Studio üzerinden 1234 portunda çalışan yerel Bilge-9B-base sunucusu.*
+
 ## Dosyalar
 
 - `yapay_zeka.py`: LM Studio sunucusuna bağlanır, few-shot örneklerini ve kelime kelime istekleri yönetir. Doğrudan çalıştırılırsa terminalden de kullanılabilir.
 - `arayuz.py`: Tkinter ile yapılmış masaüstü arayüzü. Metni yazıp "Analiz Et"e basınca sonucu tür tür listeler.
+- 
+## Kullanılan kütüphaneler
+
+- `requests` — LM Studio yerel API'sine HTTP istekleri göndermek için
+- `tkinter` — Masaüstü arayüzü için (Python ile birlikte gelir, ayrıca kurulmaz)
 
 ## Kurulum
 
@@ -19,7 +34,7 @@ Bilge-9B-base, sohbet için değil metin tamamlamak için eğitilmiş bir temel 
 2. **LM Studio'yu kur** ([lmstudio.ai](https://lmstudio.ai)), `.gguf` dosyasını modeller klasörüne `models/yayinci/model-adi/dosya.gguf` düzeninde koy, modeli yükle ve yerel sunucuyu başlat.
 3. **Bağımlılığı kur** (Tkinter Python ile birlikte gelir):
    ```bash
-   pip install requests
+   pip install -r requirements.txt
    ```
 4. **Çalıştır:**
    ```bash
