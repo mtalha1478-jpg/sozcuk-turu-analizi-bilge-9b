@@ -26,7 +26,8 @@ Bilge-9B-base, sohbet için değil metin tamamlamak için eğitilmiş bir temel 
 ## Kullanılan kütüphaneler
 
 - `requests` — LM Studio yerel API'sine HTTP istekleri göndermek için
-- `tkinter` — Masaüstü arayüzü için (Python ile birlikte gelir, ayrıca kurulmaz)
+- `tkinter` — Masaüstü kullanıcı arayüzü için *(Python standart kütüphanesi)*
+- `threading` — Analiz sırasında arayüzün donmasını önlemek için *(Python standart kütüphanesi)*
 
 ## Kurulum
 
