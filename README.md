@@ -22,7 +22,7 @@ Bilge-9B-base, sohbet için değil metin tamamlamak için eğitilmiş bir temel 
 
 - `yapay_zeka.py`: LM Studio sunucusuna bağlanır, few-shot örneklerini ve kelime kelime istekleri yönetir. Doğrudan çalıştırılırsa terminalden de kullanılabilir.
 - `arayuz.py`: Tkinter ile yapılmış masaüstü arayüzü. Metni yazıp "Analiz Et"e basınca sonucu tür tür listeler.
-- 
+
 ## Kullanılan kütüphaneler
 
 - `requests` — LM Studio yerel API'sine HTTP istekleri göndermek için
